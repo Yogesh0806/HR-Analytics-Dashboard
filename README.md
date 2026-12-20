@@ -117,7 +117,8 @@ These are investigation suggestions, not conclusions about the causes of attriti
 - GitHub — project version control and documentation
 
 **9. Repository Structure**
-'''text
+
+```text
 HR-Analytics-Dashboard/
 ├── Dashboard/
 │   └── HR_Analytics_Dashboard.pbix
@@ -128,7 +129,8 @@ HR-Analytics-Dashboard/
 │   │   └── dashboard-overview.png
 │   └── KPI Icons/
 └── README.md
-'''
+```
+
 
 **10. How to Explore the Project**
 
