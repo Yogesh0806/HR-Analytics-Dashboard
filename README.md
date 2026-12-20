@@ -119,27 +119,15 @@ These are investigation suggestions, not conclusions about the causes of attriti
 **9. Repository Structure**
 
 HR-Analytics-Dashboard/
-│
 ├── Dashboard/
 │   └── HR_Analytics_Dashboard.pbix
-│
 ├── Dataset/
 │   └── HR_Analytics-4.csv
-│
 ├── assets/
 │   ├── Screenshot/
 │   │   └── dashboard-overview.png
-│   │
 │   └── KPI Icons/
-│       ├── active-employee
-│       ├── attrition-count
-│       ├── attrition-rate
-│       ├── average-age
-│       ├── average-experience
-│       └── total-employee
-│
 └── README.md
-
 **10. How to Explore the Project**
 
 1. Clone or download this repository.
